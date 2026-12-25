@@ -1,13 +1,32 @@
-<section>
-    
-    <div class="nav">
-        <ul>
-            <li><button routerLink="/home">Início</button></li>
-            <li><button routerLink="/studies">Estudos</button></li>
-            <li><button routerLink="/professional">Profissional</button></li>
-            <li><button routerLink="/projects">Projetos</button></li>
-        </ul>
+<header class="navbar-container container">
+  <div class="navbar-menu">
+
+    <div class="navbar-logo">
+      <a routerLink="/home" aria-label="Página inicial">
+        <span class="assinatura" role="img" aria-label="Assinatura LHA">
+        </span>
+      </a>
     </div>
 
-    <hr>
-</section>
+    <hr class="navbar-divider">
+
+    <div class="navbar-dropdown">
+      <nav class="navbar-options" aria-label="Menu principal">
+        <a routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+          Início
+        </a>
+
+        <a routerLink="/professional" routerLinkActive="active">Profissional</a>
+      </nav>
+    </div>
+
+  </div>
+
+  <nav class="navbar-options mobile" aria-label="Menu principal">
+    <a routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      Início
+    </a>
+
+    <a routerLink="/professional" routerLinkActive="active">Profissional</a>
+  </nav>
+</header>

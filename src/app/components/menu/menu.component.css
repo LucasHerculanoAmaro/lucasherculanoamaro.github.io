@@ -1,71 +1,175 @@
-hr {
-    box-sizing: border-box;
-    width: 100%;
-    opacity: 1;
-    border-top: 5px solid var(--body);
-    border-radius: 5px;
-    margin: 0px;
-    margin: 2px;
+.navbar-container {
+  width: 100%;
+  position: relative;
+  z-index: 1000;
+  /* background-color: #171717; */
 }
 
-section {
-    position: relative;
-    height: 15%;
-    margin: 5px;
-
-    text-transform: uppercase;
+.navbar-menu {
+  width: 100%;
+  position: relative;
 }
 
-.nav {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
+/* Área da logo */
+.navbar-logo {
+  min-height: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  /* background-color: #171717; */
 }
 
-ul {
-    list-style: none;
+.navbar-logo a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Assinatura colorida via máscara CSS */
+.assinatura {
+  display: inline-block;
+  width: 90px;
+  aspect-ratio: 1209 / 640;
+  background-color: #d7d497;
+
+  -webkit-mask-image: url('/assets/assinatura_LHA_editavel.svg');
+  mask-image: url('/assets/assinatura_LHA_editavel.svg');
+
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+/* Linha inferior dourada */
+.navbar-divider {
+  margin: 0;
+  border: 0;
+  border-top: 5px solid #d7d497;
+  border-radius: 5px;
+  opacity: 1;
+  position: relative;
+  z-index: 2;
+}
+
+/* Área que se expande */
+.navbar-dropdown {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  /* background-color: #171717; */
+
+  max-height: 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-12px);
+
+  transition:
+    max-height 350ms ease,
+    opacity 250ms ease,
+    transform 350ms ease,
+    visibility 350ms;
+}
+
+/* Opções em uma única linha */
+.navbar-options {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 42px;
+  padding: 18px 24px;
+  text-transform: uppercase;
+  background-color: var(--body);
+  border: 5px solid #d7d497;
+  border-top: none;
+  border-radius: 0 0 30px 30px;
+  box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.6);
+  margin-bottom: 40px;
+}
+
+.navbar-options a {
+  color: #f5f5f5;
+  text-decoration: none;
+  font-size: 1rem;
+  white-space: nowrap;
+  transition: color 200ms ease;
+}
+
+.navbar-options a:hover,
+.navbar-options a.active {
+  color: #d7d497;
+}
+
+/* Ao passar o cursor, o menu desce */
+.navbar-menu:hover .navbar-dropdown,
+.navbar-menu:focus-within .navbar-dropdown {
+  max-height: 120px;
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Modificação para Mobile */
+.mobile {
+  display: none;
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 576px) {
+
+  .mobile {
     display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0;
-    padding: 0;
-}
+  }
 
-li {
-    margin: 5px;
+  .navbar-logo {
+    min-height: 75px;
+  }
+
+  .navbar-options {
+    gap: 18px;
+    flex-wrap: wrap;
     padding: 5px;
+    margin-bottom: 0px;
+    border-radius: 0 0 15px 15px;
+    height: auto !important;
+  }
 
-    color: var(--body);
+  .navbar-options a {
+    font-size: 0.9rem;
+    padding: 10px 10px;
+    /* margin-bottom: -15px; */
+  }
+
+  .navbar-dropdown{
+    display: none;
+  }
+
+  .navbar-menu:hover .navbar-dropdown,
+  .navbar-menu:focus-within .navbar-dropdown {
+    max-height: 180px;
+  }
 }
 
-button {
-    text-transform: uppercase;
-    text-decoration: none;
-    color: var(--body);
-}
+@media (max-width: 767.33px) and (orientation:landscape) {
+  .navbar-options {
+    margin-bottom: 0px;
+  }
+  .navbar-dropdown{
+    display: none;
+  }
 
-li:hover {
-    background-color: var(--body);
-    color: white !important;
-    cursor: pointer;
-
-    border-radius: 5px;
-
-    :is(button) {
-        color: white;
-    }
-}
-
-@media screen and (max-width: 450px) and (orientation:portrait) {
-    li {
-        margin: 2px;
-        padding: 2px;
-    }
-}
-
-@media screen and (max-width: 920px) and (orientation:landscape) {
-    li {
-        margin: 2px;
-        padding: 2px;
-    }
+  .mobile {
+    display: flex;
+  }
 }

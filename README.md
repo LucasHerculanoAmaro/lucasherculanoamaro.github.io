@@ -1,6 +1,6 @@
 # Portfólio de Lucas Herculano Amaro
 
-Este é meu portfólio desenvolvido com **Angular 18**, hospedado no **GitHub Pages**, onde compartilho minha trajetória como desenvolvedor e analista de sistemas.
+Este é meu portfólio desenvolvido com **Angular 21**, hospedado no **GitHub Pages**, onde compartilho minha trajetória como desenvolvedor e analista de sistemas.
 
 A proposta deste projeto é apresentar, de forma organizada e interativa, minhas experiências acadêmicas e profissionais, além dos principais projetos que desenvolvi ao longo da minha jornada.
 
@@ -12,16 +12,14 @@ Você pode visualizar o portfólio em produção através do link abaixo:
 
 ## 🧭 Estrutura de Navegação
 
-O portfólio é dividido em quatro seções principais:
+O portfólio está organizado em duas páginas principais:
 
-- **Início**: Apresentação pessoal e objetivo do portfólio  
-- **Estudos**: Formação acadêmica e cursos complementares  
-- **Profissional**: Experiências profissionais, responsabilidades e tecnologias aplicadas  
-- **Projetos**: Principais projetos desenvolvidos, com detalhes técnicos e impacto
+- **Início**: Apresentação pessoal e objetivo do portfólio
+- **Profissional**: Formação, experiências, responsabilidades e tecnologias
 
 ## 🛠️ Tecnologias Utilizadas
 
-- [Angular 18](https://angular.io/)
+- [Angular 21](https://angular.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [HTML5 e CSS3](https://developer.mozilla.org/)
 - [GitHub Pages](https://pages.github.com/)
@@ -35,8 +33,8 @@ Para clonar e rodar este projeto na sua máquina local:
 
     1º git clone https://github.com/LucasHerculanoAmaro/lucasherculanoamaro.github.io.git
     2º cd lucasherculanoamaro.github.io
-    3º npm install
-    4º ng serve
+    3º npm ci
+    4º npm start
 
 ## 📃 Licença
 

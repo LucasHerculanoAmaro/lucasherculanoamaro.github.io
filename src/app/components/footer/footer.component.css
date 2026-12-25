@@ -2,6 +2,7 @@ section {
     position: relative;
     height: 15%;
     margin: 5px;
+    /*margin-top: 440px;  Medida provisória */
     font-size: 10px;
 }
 
@@ -9,13 +10,14 @@ p {
     margin: 0px;
 }
 
-hr {
-    box-sizing: border-box;
-    width: 100%;
-    opacity: 1;
-    border-top: 5px solid var(--body);
+.footer-divider {
+    margin: 0;
+    border: 0;
+    border-top: 5px solid #d7d497;
     border-radius: 5px;
-    margin: 2px;
+    opacity: 1;
+    position: relative;
+    z-index: 2;
 }
 
 /*Rodapé*/
@@ -53,6 +55,10 @@ img:hover {
 .list-total {
     text-align: center;
     justify-content: center center;
+}
+
+.recado {
+    text-align: center;
 }
 
 @media screen and (max-width: 420px) and (orientation:portrait) {

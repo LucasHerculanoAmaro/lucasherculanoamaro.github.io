@@ -8,7 +8,7 @@ describe('ProfessionalComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [ProfessionalComponent]
+      declarations: [ProfessionalComponent]
     })
     .compileComponents();
 

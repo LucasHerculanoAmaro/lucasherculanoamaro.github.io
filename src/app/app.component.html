@@ -1,25 +1,11 @@
 <section>
+    
+    <app-menu></app-menu>
 
-  <div class="container">
-      <div>
-          <app-menu></app-menu>
-      </div>
+    <div class="principal-box">
+        <router-outlet></router-outlet>
+    </div>
 
-      <div class="principal-box">
-          
-          <!-- <app-first-page></app-first-page> -->
-          <!-- <app-second-page></app-second-page> -->
-          <!-- <app-professional></app-professional> -->
-          <!-- <app-projects></app-projects> -->
-          <router-outlet></router-outlet>
-
-
-      </div>
-
-      <div>
-          <app-footer></app-footer>
-      </div>
-      
-  </div>
+    <app-footer></app-footer>
 
 </section>

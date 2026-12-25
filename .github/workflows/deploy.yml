@@ -8,34 +8,33 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Clonar repositório
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Instalar Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '22'
+          cache: npm
 
       - name: Instalar dependências
-        run: npm install
-
-      - name: Instalar Angular CLI
-        run: npm install -g @angular/cli
+        run: npm ci
 
       - name: Build do projeto Angular
-        run: ng build --base-href=/ --configuration production
+        run: npm run build -- --base-href=/ --configuration production
 
       - name: Criar arquivo .nojekyll
         run: echo "" > dist/browser/.nojekyll
 
       - name: Criar 404.html para rotas do Angular
-        run: |
-          echo '<!DOCTYPE html><html><head><meta charset="utf-8"><title>Redirecionando...</title><script>var path = window.location.pathname;var query = window.location.search || "";var hash = window.location.hash || "";window.location.replace("/index.html?redirect=" + path + query + hash);</script></head><body><p>Redirecionando para a aplicação...</p></body></html>' > dist/browser/404.html
+        run: cp dist/browser/index.html dist/browser/404.html
 
       - name: Deploy no GitHub Pages
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist/browser

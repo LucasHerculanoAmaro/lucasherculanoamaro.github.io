@@ -1,3 +1,9 @@
+app-menu,
+app-footer {
+    display: flex;
+    justify-content: center;
+}
+
 .container {
     position: absolute;
     top: 50%;
@@ -13,7 +19,7 @@
 
 .principal-box {
     position: relative;
-    height: 75%;
+    height: 68vh;
     margin: 15px;
     overflow-x: auto;
 }
@@ -21,7 +27,8 @@
 @media screen and (max-width: 450px) and (orientation: portrait) {
 
     .principal-box {
-        height: 80%;
+        height: 75vh;
+        margin: auto;
     }
 
 }

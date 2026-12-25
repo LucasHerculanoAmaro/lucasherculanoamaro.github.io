@@ -1,115 +1,256 @@
-<div class="container fade-in">
+<section class="fade-in">
 
-    <!-- Solutions -->
-    <h3>Analista de Sistemas</h3>
+    <div class="topicos">
+        <h3>Principais Formações Acadêmicas</h3>
+    </div>
 
-    <p><i>Solutions - PJ</i> (Atualmente) </p>
+    <div class="container">
+        <div class="intro">
+            <div class="card">
+                <div class="card-icon">
+                    <!-- <img src="../../../assets/icons/bootcamp-marrom.png" alt="Bootcamp"> -->
+                    <img [src]="(currentTheme$ | async) === 'principal'
+                        ? '../../../assets/icons/bootcamp-verde.png'
+                        : 'assets/icons/bootcamp-marrom.png'" 
+                        alt="Bootcamp">
+                </div>
 
-    <p>Atuo no desenvolvimento de soluções tecnológicas sob demanda, com foco em aplicações web modernas, escaláveis e alinhadas às necessidades de diferentes segmentos de clientes.</p>
+                <h4>Desenvolvedor Full Stack Java Jr.</h4>
 
-    <p>Responsabilidades e atividades desempenhadas:</p>
+                <hr>
 
-    <ul>
-        <li>Desenvolvimento full stack utilizando <b>Angular</b> no front-end e <b>Spring Boot</b> no back-end;</li>
-        <li>Criação e consumo de <b>APIs RESTful</b>, promovendo integração eficiente entre sistemas;</li>
-        <li>Planejamento e prototipação de interfaces no <b>Figma</b>, com foco em usabilidade e identidade visual;</li>
-        <li>Realização de testes de API e validação de endpoints utilizando <b>Postman;</b></li>
-        <li>Adoção de práticas de <b>Clean Code</b> e princípios <b>SOLID</b> para garantir legibilidade, manutenibilidade e escalabilidade;</li>
-        <li>Versionamento de código com <b>Git</b> e <b>GitHub</b>, incluindo automação de pipelines com <b>GitHub Actions</b> (<b>CI/CD</b>);</li>
-        <li>Participação em times ágeis com metodologias <b>Scrum</b> e <b>Kanban</b>, colaborando em todas as etapas do ciclo de desenvolvimento.</li>
-    </ul>
-    
-    <b>Principal projeto:</b>
-    
-    <ul>
-        <li><b>Website institucional para empresa de tecnologia</b> – Site responsivo desenvolvido em Angular com foco em design e acessibilidade. Veja o Website <a href="https://www.solutions-services.com.br/home" target="_blank">aqui</a>.</li>
-    </ul>
+                <ul class="list-group">
+                    <li class="list-group-item">Generation Brasil</li>
+                    <li class="list-group-item">Formado em 2022</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img [src]="(currentTheme$ | async) === 'principal'
+                        ? 'assets/icons/faculdade-verde.png'
+                        : 'assets/icons/faculdade-marrom.png'" 
+                        alt="Bootcamp">
+                </div>
 
-    <hr>
+                <h4>Análise e Desenvolvimento de Sistemas</h4>
 
-    <!-- Profº Dev -->
-    <h3>Professor de Desenvolvimento de Sistemas e Informática </h3>
-    <p><i>Grupo Educacional Sequencial - PJ</i></p>
+                <hr>
 
-    <p>Atuei como professor dos cursos técnicos de <b>Desenvolvimento de Sistemas</b> e <b>Informática para Internet</b>.</p>
-    
-    <p>Meu objetivo é preparar os alunos para o mercado de trabalho, transmitindo os conhecimentos que adquiri ao longo da minha jornada como desenvolvedor e analista de dados.</p>
+                <ul class="list-group">
+                    <li class="list-group-item">Técnologo - UNISA</li>
+                    <li class="list-group-item">Formado em 2023</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img [src]="(currentTheme$ | async) === 'principal'
+                        ? 'assets/icons/pos-graduacao-verde.png'
+                        : 'assets/icons/pos-graduacao-marrom.png'" 
+                        alt="Bootcamp">
+                </div>
 
-    <p>Principais conteúdos ministrados:</p>
+                <h4>Arquitetura e Desenvolvimento Java</h4>
 
-    <p><b>Desenvolvimento Front-End</b></p>
+                <hr>
 
-    <ul>
-        <li><b>HTML</b>, <b>CSS</b>, <b>JavaScript</b> e <b>TypeScript</b></li>
-        <li><b>Angular Framework</b> com a IDE <b>Visual Studio Code</b></li>
-        <li>Organização e estruturação de projetos com boas práticas</li>
-    </ul>
+                <ul class="list-group">
+                    <li class="list-group-item">Pós Graduação - FIAP</li>
+                    <li class="list-group-item">Formado em 2026</li>
+                </ul>
+            </div>
+        </div>
+    </div>
 
-    <p><b>Desenvolvimento Back-End</b></p>
+    <div class="topicos">
+        <h3>Experiências Profissionais Relevates</h3>        
+    </div>
+    <div class="container">
+        <div class="intro">
+            <div class="card">
+                <div class="card-icon">
+                    <img [src]="(currentTheme$ | async) === 'principal'
+                        ? '../../../assets/icons/hospital-verde.png'
+                        : 'assets/icons/hospital-marrom.png'" 
+                        alt="Experiência como Analista de Dados em Hospital">
+                </div>
 
-    <ul>
-        <li>Fundamentos da linguagem <b>Java</b></li>
-        <li>Desenvolvimento com a <b>IDE Eclipse</b></li>
-        <li>Criação de <b>APIs RESTful</b> com <b>Spring Boot</b></li>
-        <li>Projetos <b>CRUD</b> com <b>MySQL</b></li>
-        <li>Testes de requisição com <b>Postman</b></li>
-        <li>Documentação de APIs com <b>Swagger</b></li>
-    </ul>
+                <h4>Analista de Dados </h4>
+                <h4>em Business Intelligence</h4>
 
-    <p><b>Desenvolvimento Full Stack</b></p>
+                <hr>
 
-    <ul>
-        <li>Prototipação de interfaces com <b>Figma</b> e <b>Canva</b></li>
-        <li>Integração de sistemas utilizando <b>Spring Boot</b> e <b>Angular</b></li>
-        <li>Consumo de APIs e estilização com CSS</li>
-        <li>Conexão com banco de dados <b>MySQL</b></li>
-    </ul>
+                <ul class="list-group">
+                    <li class="list-group-item">Einstein Hospital Israelita</li>
+                    <li class="list-group-item">Julho de 2022 - Junho de 2023</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img [src]="(currentTheme$ | async) === 'principal'
+                        ? 'assets/icons/notebook-verde.png'
+                        : 'assets/icons/notebook-marrom.png'" 
+                        alt="Experiência como Professor de Desenvolvimento de Sistemas">
+                </div>
 
-    <p><b>Banco de Dados</b></p>
+                <h4>Professor</h4>
+                <h4>Desenvolvimento de Sistemas</h4>
 
-    <ul>
-        <li>Fundamentos de bancos de dados relacionais</li>
-        <li>Linguagem <b>SQL</b> e principais comandos</li>
-        <li>Utilização do <b>MySQL</b> (<b>Command Line</b> e <b>Workbench</b>)</li>
-        <li>Introdução à visualização de dados com <b>Power BI</b></li>
-    </ul>
+                <hr>
 
-    <p><b>Versionamento de Código</b></p>
+                <ul class="list-group">
+                    <li class="list-group-item">Escola Técnica Sequencial</li>
+                    <li class="list-group-item">Agosto de 2023 - Março de 2025</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img [src]="(currentTheme$ | async) === 'principal'
+                        ? 'assets/icons/tree-verde.png'
+                        : 'assets/icons/tree-marrom.png'" 
+                        alt="Experiência como Desenvolvedor Full Stack Java">
+                </div>
 
-    <ul>
-        <li>Apresentação do <b>GitHub</b></li>
-        <li>Comandos básicos de Git e boas práticas de versionamento</li>
-    </ul>
+                <h4>Desenvolvedor</h4>
+                <h4>Full Stack Java</h4>
 
-    <hr>
+                <hr>
+                
+                <ul class="list-group">
+                    <li class="list-group-item">JT Solutions</li>
+                    <li class="list-group-item">Março de 2025 - Atual</li>
+                </ul>
+            </div>
+        </div>
+    </div>
 
-    <!-- HIAE -->
-    <h3>Analista de Dados (BI)</h3>
-    
-    <p><i>Hospital Israelita Albert Einstein - Estágio</i></p>
+    <div class="topicos">
+        <h3>Linguagens de Domínio</h3>
+    </div>
+    <div class="container">
+        <div class="intro linguagens">
+            <div class="card">
+                <div class="card-icon">
+                    <!-- <img src="../../../assets/icons/bootcamp-marrom.png" alt="Bootcamp"> -->
+                    <img src="../../../assets/icons/Java.png" alt="Java">
+                </div>
 
-    <p>Durante essa experiência no <b>Núcleo de BI</b> do setor de <b>Big Data & Analytics</b>, atuei em atividades relacionadas à manipulação e análise de dados, relatórios e administração de banco de dados.</p>
+                <h4>Java</h4>
 
-    <p>Principais responsabilidades e aprendizados:</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img src="../../../assets/icons/JavaScript.png" alt="JavaScript">
+                </div>
 
-    <ul>
-        <li>Elaboração de relatórios dinâmicos e paginados com a linguagem SQL;</li>
-        <li>Utilização do processo <b>ETL (Extract, Transform, Load)</b> para integração e atualização de dados em tabelas;</li>
-        <li>Aprendizado de boas práticas para modelagem de dados, criação de bancos, tabelas e colunas;</li>
-        <li>Execução de testes em relatórios para validação com dados atualizados.</li>
-    </ul>
+                <h4>JavaScript</h4>
 
-    <p>Tecnologias e metodologias utilizadas:</p>
-    
-    <ul>
-        <li>Linguagem <b>SQL</b></li>
-        <li>SQL Server <b>Management Studio</b> (SSMS)</li>
-        <li>SQL Server <b>Integration Services</b> (SSIS)</li>
-        <li>SQL Server <b>Reporting Services</b> (SSRS)</li>
-        <li>Visual Studio Data Tools</li>
-        <li>Microsoft <b>Power BI</b></li>
-        <li>Microsoft <b>Azure</b></li>
-        <li>Metodologia ágil <b>SCRUM</b> e <b>KANBAN</b></li>
-    </ul>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img src="../../../assets/icons/TypeScript.png" alt="TypeScript">
+                </div>
 
-</div>
+                <h4>TypeScript</h4>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <!-- <img src="../../../assets/icons/bootcamp-marrom.png" alt="Bootcamp"> -->
+                    <img src="../../../assets/icons/SQL.png" alt="SQL">
+                </div>
+
+                <h4>SQL</h4>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="topicos">
+        <h3>Frameworks e Bibliotecas de Domínio</h3>
+    </div>
+
+    <div class="container">
+        <div class="intro frameworks">
+            <div class="card">
+                <div class="card-icon">
+                    <img src="../../../assets/icons/Angular.png" alt="Angular">
+                </div>
+
+                <h4>Angular</h4>
+
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img src="../../../assets/icons/Spring.png" alt="Spring">
+                </div>
+
+                <h4>Spring</h4>
+
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img src="../../../assets/icons/Node.png" alt="Node">
+                </div>
+
+                <h4>Node</h4>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="topicos">
+        <h3>Ferramentas e Plataformas</h3>
+    </div>
+
+    <div class="container">
+        <div class="intro ferramentas">
+            <div class="card">
+                <div class="card-icon">
+                    <img src="../../../assets/icons/Docker.png" alt="Docker">
+                </div>
+
+                <h4>Docker</h4>
+
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img src="../../../assets/icons/Git.png" alt="Git">
+                </div>
+
+                <h4>Git</h4>
+
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img src="../../../assets/icons/Github.png" alt="Github">
+                </div>
+
+                <h4>Github</h4>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img src="../../../assets/icons/Azure.png" alt="Azure">
+                </div>
+
+                <h4>Azure</h4>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img src="../../../assets/icons/PowerBI.png" alt="Power BI">
+                </div>
+
+                <h4>Power BI</h4>
+            </div>
+            <div class="card">
+                <div class="card-icon">
+                    <img src="../../../assets/icons/SSRS.png" alt="Reporting Services">
+                </div>
+
+                <h4>Reporting Services</h4>
+            </div>
+            
+        </div>
+
+    </div>
+
+</section>
